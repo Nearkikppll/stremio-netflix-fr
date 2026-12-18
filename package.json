@@ -1,0 +1,8 @@
+{
+  "name": "stremio-netflix-fr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catalogue Netflix France pour Stremio avec liens vers Netflix",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
